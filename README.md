@@ -46,6 +46,8 @@ Le fichier `src/moyenne.alg` demande à l'utilisateur de rentrer 3 notes, calcul
 
 \## Effectuer un test
 
+Testé avec 12, 14 et 16 : moyenne obtenue 14, mention Admis.
+
 
 
 \## Ines BOurezg groupe FB
