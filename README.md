@@ -50,7 +50,7 @@ Testé avec 12, 14 et 16 : moyenne obtenue 14, mention Admis.
 
 
 
-\## Ines BOurezg groupe FB
+\## Ines Bourezg groupe F
 
 \## décembre 2026
 
