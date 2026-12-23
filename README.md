@@ -4,7 +4,7 @@
 
 \## Présentation
 
-Dans le cadre du TP sur Git et GitHub, j'ai créé un petit programme sur AlgoBox pour m'entraîner à utiliser le versionnage, les commits et la mise en ligne d'un projet.
+Dans le cadre du TP sur Git et GitHub, j'ai créé un petit programme sur AlgoBox pour m'entraîner à utiliser le versionnage, ainsi que les commits et la mise en ligne d'un projet.
 
 
 
@@ -42,5 +42,13 @@ Le fichier `src/moyenne.alg` demande à l'utilisateur de rentrer 3 notes, calcul
 
 3\. Faire \*\*Fichier > Ouvrir\*\* et choisir `src/moyenne.alg`.
 
-4\. Lancer le test de l'algorithme et entrer 3 notes.
+
+
+\## Effectuer un test
+
+
+
+\## Ines BOurezg groupe FB
+
+\## décembre 2026
 
